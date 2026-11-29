@@ -1,5 +1,7 @@
 # Steco Excel(ence)
 
+![Capture d'écran de l'application](<Capture d'écran 2026-11-29 221845.png>)
+
 Application Windows Forms (.NET Framework 4.7.2) pour préparer automatiquement des plans à partir d’une nomenclature Excel Argumat.
 
 ## Fonctionnalités
