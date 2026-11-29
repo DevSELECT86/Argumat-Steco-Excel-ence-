@@ -27,14 +27,6 @@ Application Windows Forms (.NET Framework 4.7.2) pour préparer automatiquement 
 - .NET Framework **4.7.2**
 - Microsoft Excel installé (interop utilisé par l’application)
 
-## Installation / Build
-
-1. Cloner le dépôt.
-2. Ouvrir `Steco Excel(ence).sln` dans Visual Studio.
-3. Restaurer/valider les références.
-4. Compiler en `Debug` ou `Release`.
-
-> ⚠️ Le projet contient des références locales (ex. `Microsoft.Office.Interop.Excel`, `SmoothProgressBar`) pouvant pointer vers des chemins machine. Adapter les références si nécessaire.
 
 ## Utilisation
 
@@ -65,7 +57,3 @@ L’application crée un dossier horodaté dans le répertoire d’exécution et
 - Le splash screen rappelle de fermer Excel avant usage.
 - La lecture se fait sur la première feuille Excel.
 - Le traitement repose sur les 6 derniers caractères de la référence pour retrouver les dossiers de bibliothèque.
-
-## Licence
-
-À définir (`MIT`, `propriétaire`, etc.).
